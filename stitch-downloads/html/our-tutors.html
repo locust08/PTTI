@@ -1,0 +1,367 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ecda",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#102220",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<!-- Standardized Header from SCREEN_18 -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+<div class="flex items-center gap-2">
+<div class="bg-primary p-2 rounded-lg">
+<img alt="PTTI Logo" class="h-6 w-6 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGAfd6gSFCBGr1dp1GTl_gek-1HdcaxUa7llDpaw903zqmL6eJfY9vnOEp4pXn9K6ecAS57RJhIV_FqZlKJDbCrs0NxQztBUa2jBZpk77trFcQ67-Z383hxpWFqXoxyZfOXRQ6iZjSjG259tpurtgcBdGHOxEzvSRbvVbLSFqOoRnX-ecxP19Iq65qeKJUpyF5rk2fzPIOthj1sqEOZDLngHu3cgEGbK7tz62xQodlzioycSBSUw5eqb8UBcf5oQNJaV1-Mw_Suz4" style="">
+</div>
+<span class="text-2xl font-black tracking-tighter text-slate-900 dark:text-slate-100" style="">PTTI</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors text-slate-600 dark:text-slate-400" href="#" style="">Home</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors text-slate-600 dark:text-slate-400" href="#" style="">About Us</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors text-slate-600 dark:text-slate-400" href="#" style="">Courses</a>
+<a class="text-sm font-semibold text-primary" href="#" style="">Our Tutors</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors text-slate-600 dark:text-slate-400" href="#" style="">Success Stories</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors text-slate-600 dark:text-slate-400" href="#" style="">Blog</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="hidden sm:flex px-5 py-2 text-sm font-bold bg-primary/10 text-primary hover:bg-primary/20 rounded-lg transition-all" style="">Login</button>
+<button class="px-5 py-2 text-sm font-bold bg-primary text-background-dark hover:shadow-[0_0_20px_rgba(19,236,218,0.4)] rounded-lg transition-all" style="">Register</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 max-w-7xl mx-auto w-full px-6 py-10 lg:px-20">
+<!-- Hero Header -->
+<div class="mb-10">
+<h1 class="text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-slate-100 tracking-tight mb-4" style="">Our Expert Tutors</h1>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl" style="">
+                    Learn from industry-leading educators who are passionate about student success and academic excellence. 
+                    Our tutors bring years of experience and proven results.
+                </p>
+</div>
+<!-- Filters Section -->
+<div class="flex flex-wrap items-center gap-3 mb-10 overflow-x-auto pb-2">
+<button class="flex h-10 items-center justify-center gap-2 rounded-lg bg-primary text-background-dark px-4 font-semibold text-sm" style="">
+                    All Subjects
+                </button>
+<button class="flex h-10 items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-4 font-medium text-sm hover:bg-primary/20 transition-colors" style="">
+                    Mathematics <span class="material-symbols-outlined text-sm" style="">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-4 font-medium text-sm hover:bg-primary/20 transition-colors" style="">
+                    Physics <span class="material-symbols-outlined text-sm" style="">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-4 font-medium text-sm hover:bg-primary/20 transition-colors" style="">
+                    Chemistry <span class="material-symbols-outlined text-sm" style="">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-4 font-medium text-sm hover:bg-primary/20 transition-colors" style="">
+                    Biology <span class="material-symbols-outlined text-sm" style="">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-4 font-medium text-sm hover:bg-primary/20 transition-colors" style="">
+                    Languages <span class="material-symbols-outlined text-sm" style="">keyboard_arrow_down</span>
+</button>
+</div>
+<!-- Tutors Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+<!-- Tutor 1 -->
+<div class="group bg-white dark:bg-slate-800/50 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:border-primary transition-all duration-300">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Female tutor smiling in a professional portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkZEJcEHj-j7NMLRjj9BuQGjToKU6KLc884dItLv39AWDKi-fJVJB5H1oNAn33JM6s-Jxogkc-jVG2wZLcQ6HlEXuKv_b2tZvsI4ZoJfitVMQ1VjG8rGVC7JZ7J8RfblrLkrO6KRIrXDa1cPi3MR_xiqfnIjCW5ulYepWaZAfIdsxm3eLoyCoa-jhb4WcU_-gtOkHTMFgM-2aHWLCOetgZtayA2LCdlBTvMeEjPWlEqmFvxha4A4t3KMD1X8H0DZ9P83RWjwoq6QI" style="">
+<div class="absolute top-3 left-3 bg-primary/90 text-background-dark text-xs font-bold px-3 py-1 rounded-full uppercase" style="">Top Rated</div>
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100" style="">Cikgu Fana</h3>
+<p class="text-primary font-medium text-sm mb-2" style="">Pengasas PTTI&nbsp;</p>
+<div class="flex items-center gap-1 text-amber-500 mb-3">
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="text-xs text-slate-500 ml-1" style="">(120+ reviews)</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2 mb-4" style="">Over 10 years of experience helping students master complex calculus and algebra concepts.</p>
+<button class="w-full py-2.5 bg-background-light dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-semibold hover:bg-primary hover:text-background-dark hover:border-primary transition-all" style="">View Profile</button>
+</div>
+</div>
+<!-- Tutor 2 -->
+<div class="group bg-white dark:bg-slate-800/50 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:border-primary transition-all duration-300">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Male tutor with glasses smiling confidently" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCO5Gf0S-xFyOKF0tNalhylVxTE9836B5vO2speaSmz08Y2qfJsseOE8g-rZIzoNDJB1Q4rn3ZkoeJbJDianVLFyFbjvDv_tnr5c6tCtZBdLILDz0G3UJ-zrVok-EfnS-ZBdXTdu-mY57KMNy6GwKS535euxdDv-B4aOqNPPKOUEHfr8VYGDkw4DrHzBo1aWikIy60F2qSzQTYtCgOSzWOU97SZ2Z_m_2QUEMc6LSSDjKtVuvVu7Qr4mbJZ-Z0tVkjHMu0okgyAfx8" style="">
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100" style="">Cikgu Berg</h3>
+<p class="text-primary font-medium text-sm mb-2" style="">Guru Pakar Fzik SPM</p>
+<div class="flex items-center gap-1 text-amber-500 mb-3">
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm" style="">star</span>
+<span class="text-xs text-slate-500 ml-1" style="">(98 reviews)</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2 mb-4" style="">Specialist in quantum mechanics and preparing students for competitive engineering entrance exams.</p>
+<button class="w-full py-2.5 bg-background-light dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-semibold hover:bg-primary hover:text-background-dark hover:border-primary transition-all" style="">View Profile</button>
+</div>
+</div>
+<!-- Tutor 3 -->
+<div class="group bg-white dark:bg-slate-800/50 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:border-primary transition-all duration-300">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Young female tutor in a classroom setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiwcIpzWzCwFX3XQSXsxn8UGDrzxcsnZDWIm3a0YgOzZJjLC2z1fokA-I28fwrZfxsyIkcwjSahvOWVtsXypqfzOGuqVqWucFnd6a6WlA20hpNSkiWOR4gmBMVXocovy1pOpwWxNcL_D6DUvCYEx-lT9MXqo0daCkk2RvTDSI7E4bRbo3h7KmTHs1col82KpHIkxf_Db12Nx9QDGK6NEJh6KVV0nvna_E2-g5fXY3oeK2xUXdJa5hwHPSl7ldbqJ6fnMCquTU4f-c" style="">
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100" style="">Cikgu Aiman</h3>
+<p class="text-primary font-medium text-sm mb-2" style="">Pengajar Teknik Fizik/Sains</p>
+<div class="flex items-center gap-1 text-amber-500 mb-3">
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="text-xs text-slate-500 ml-1" style="">(210+ reviews)</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2 mb-4" style="">IELTS Specialist with a track record of helping students achieve band 8.0 and above.</p>
+<button class="w-full py-2.5 bg-background-light dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-semibold hover:bg-primary hover:text-background-dark hover:border-primary transition-all" style="">View Profile</button>
+</div>
+</div>
+<!-- Tutor 4 -->
+<div class="group bg-white dark:bg-slate-800/50 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:border-primary transition-all duration-300">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Male teacher in professional attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEiK1EhC_EQNaWFgpDV9SFKh9rjaTkCVPZxQRVjrWUI3ofXmD5OsJj1piRaJ6CHGpBKItLN87n3S4_QrquqKByH8RDwqrYMrqmf0flj65G_i-JFsQZUhIm6QmqELUiH5cnHv9pib_C-vldXVw9e9eeiP2g1KxDm_ckm5m3C6kcM4XNQ9dx0yP1m6NrWxry10y3t8E15tyO55r_t8kyv8Y9-f0aIeoZM_0Dz_eIV8p3tMJ956zkghwQVe55ZxYWL_3W7OshQ4zFLOE" style="">
+<div class="absolute top-3 left-3 bg-primary/90 text-background-dark text-xs font-bold px-3 py-1 rounded-full uppercase" style="">New</div>
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100" style="">Cikgu Amir</h3>
+<p class="text-primary font-medium text-sm mb-2" style="">Guru Kimia SPM</p>
+<div class="flex items-center gap-1 text-amber-500 mb-3">
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm" style="">star</span>
+<span class="text-xs text-slate-500 ml-1" style="">(45 reviews)</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2 mb-4" style="">Former research fellow dedicated to making chemical reactions easy to understand and memorize.</p>
+<button class="w-full py-2.5 bg-background-light dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-semibold hover:bg-primary hover:text-background-dark hover:border-primary transition-all" style="">View Profile</button>
+</div>
+</div>
+<!-- Tutor 5 -->
+<div class="group bg-white dark:bg-slate-800/50 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:border-primary transition-all duration-300">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Female tutor looking helpful" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAkXFoXyNdIt3ilNuTZ9hc4ePEOuRALU55n3zOJnCm7t0Zs2e9ZCKppZqhBOmaGUorvrZF9gZfxJcTK0vZffaANtrmMmjcjwllFmmG15hxIJ4uMvoNRM7123NeWMikOcZOuS-7AHFTBnjwn6qWDTCOiiaCH7B3BiNsDTRGs045o8uf6ngmeqrXZO9nzlQEvTYoI0xdECDYxUZ7B__wYJedMSZWWbm7p57Q0eSOaVH0ele0QC_AXX0PnpU3UdKtz44bh0tEaWUd9_w" style="">
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100" style="">Cikgu Faiz</h3>
+<p class="text-primary font-medium text-sm mb-2" style="">Guru Kimia SPM</p>
+<div class="flex items-center gap-1 text-amber-500 mb-3">
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="text-xs text-slate-500 ml-1" style="">(156 reviews)</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2 mb-4" style="">Interactive teaching style that brings history to life through storytelling and critical analysis.</p>
+<button class="w-full py-2.5 bg-background-light dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-semibold hover:bg-primary hover:text-background-dark hover:border-primary transition-all" style="">View Profile</button>
+</div>
+</div>
+<!-- Tutor 6 -->
+<div class="group bg-white dark:bg-slate-800/50 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:border-primary transition-all duration-300">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Male professor in a library" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnX8dN_o1mzk1_vupW4eMrUNuLC0voNPqoy8lC5jybbPiROr6bp70My1qV9ARqjbVC3DXq0Xj3beLYbHfUP0JRT1G0AwmWL8zAQFG1FWrnY9-9xkr6-GBLl-BmN-JP89MkJgTdmOco2nPrsEeai_8nYfMSw-bj2zUDj2zyd4V0PZpHHgP95R8I4DXCKshzAvIS8KCgDPTaPoIoz76367g3lTuJVDQpHezi8hVBLai78XOSv_I9-CiD0s9RMa7RmMOb8k7uYttX4Iw" style="">
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100" style="">Cikgu Sya</h3>
+<p class="text-primary font-medium text-sm mb-2" style="">Guru Matematik dan AddMath</p>
+<div class="flex items-center gap-1 text-amber-500 mb-3">
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="text-xs text-slate-500 ml-1" style="">(180+ reviews)</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2 mb-4" style="">Extensive research background, specializing in genetics and cellular structures for advanced levels.</p>
+<button class="w-full py-2.5 bg-background-light dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-semibold hover:bg-primary hover:text-background-dark hover:border-primary transition-all" style="">View Profile</button>
+</div>
+</div>
+<!-- Tutor 7 -->
+<div class="group bg-white dark:bg-slate-800/50 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:border-primary transition-all duration-300">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Professional female tutor portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhKe1JiKLrVB-8ZbZ0NAEHPz7RBUYo7odUfJ04Ay9kkKJWfIIxEvZzbThNLzbx5AmOqr9531qplWpfTZGwmk0dqY8KL8YpeCngHcntvu6ElbfLAaBHItK6ElfiwwOKgmDTXVfwjIXJ3KSDcSqv5YftEO9z9Vj--J_MP7DftJR839VyxWHnnGTFKv-IuMI56_IxFera33tu_q4OYRaiCToIlO5blyPRjVz-QtbCcbPCbIoT-vZ2aYWJfHo6W2zdNwuAvFvAu_JMniQ" style="">
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100" style="">Cikgu Fatimah</h3>
+<p class="text-primary font-medium text-sm mb-2" style="">Guru Matematik</p>
+<div class="flex items-center gap-1 text-amber-500 mb-3">
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm" style="">star</span>
+<span class="text-xs text-slate-500 ml-1" style="">(72 reviews)</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2 mb-4" style="">Coding expert teaching Python, Java, and web development fundamentals to beginners.</p>
+<button class="w-full py-2.5 bg-background-light dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-semibold hover:bg-primary hover:text-background-dark hover:border-primary transition-all" style="">View Profile</button>
+</div>
+</div>
+<!-- Tutor 8 -->
+<div class="group bg-white dark:bg-slate-800/50 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:border-primary transition-all duration-300">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Enthusiastic male tutor" src="https://cdn.nona.my/2024/01/DSC_0040-scaled.jpg" style="">
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100" style="">Dr Noordin Darus</h3>
+<p class="text-primary font-medium text-sm mb-2" style="">Penceramah &amp; Pengajar Jemputan</p>
+<div class="flex items-center gap-1 text-amber-500 mb-3">
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="material-symbols-outlined text-sm fill-1" style="">star</span>
+<span class="text-xs text-slate-500 ml-1" style="">(134 reviews)</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2 mb-4" style="">Making economic theories simple through real-world applications and exam-focused techniques.</p>
+<button class="w-full py-2.5 bg-background-light dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-semibold hover:bg-primary hover:text-background-dark hover:border-primary transition-all" style="">View Profile</button>
+</div>
+</div>
+</div>
+<!-- Testimonials Header -->
+<div class="mt-20 mb-10 text-center">
+<h2 class="text-3xl font-bold text-slate-900 dark:text-slate-100 tracking-tight" style="">What Our Students Say</h2>
+<div class="h-1 w-20 bg-primary mx-auto mt-4 rounded-full"></div>
+</div>
+<!-- Testimonials Section -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="p-6 bg-slate-100 dark:bg-slate-800/30 rounded-xl border border-transparent hover:border-primary/30 transition-all">
+<div class="flex items-center gap-4 mb-4">
+<div class="size-12 rounded-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Student headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1IB-oBV-JEBQ3gkPDuqIV3Y_nstskY61xtwcL-6EyLYwOEFoWMFEvkwdHHmR2HQ2stFSxj7oPnTVkrvAsoaT0DZuTd55HxncO8KdEDaYABJ8gao2UfWd1YgIfe1o6LDBiXdY4b60G4GUcwOsc2DiL_cF2eMaBmXyTIweGJUT08VLy-lL7afv4QMv0_jxMqZv4BQilFkx-fiwPgCU5fG7DrGScwA1BGutSGOfJkjOKdCbm4t-ZhRY0wTqhxt-OdUwAa5eb2FLynTk" style="">
+</div>
+<div>
+<p class="font-bold text-slate-900 dark:text-slate-100" style="">Daniel Lim</p>
+<p class="text-xs text-slate-500" style="">IGCSE Mathematics Student</p>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm italic" style="">"Dr. Sarah made calculus seem like a breeze. Her methods are so logical and easy to follow. I went from a C to an A* in just six months!"</p>
+</div>
+<div class="p-6 bg-slate-100 dark:bg-slate-800/30 rounded-xl border border-transparent hover:border-primary/30 transition-all">
+<div class="flex items-center gap-4 mb-4">
+<div class="size-12 rounded-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Student headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI9ht_l6__orddMLD7Q0Rdy0KDb-31Ot0ZZrn1cXBmrFE9miKOrAayyDYOLiF5MAHM5g6RkUB7vsblhgamAuNkqIk4Kr2NXJ6vYzxcNiTW-L7YbskwFnf-dP3zUKFitKEJ3-jFD5q1n2_YSXpZO0jNwfb7Y0lIP_KFbry5n2J_0-tyXIphH5rPyqSqKAluF-eJt3bdMGl-OgkX4LFBrcD5RCfg33YQKEophixHfeI7Vw6VByjXUbXjzKowfrhtVLgNNOh-j8Y8EYk" style="">
+</div>
+<div>
+<p class="font-bold text-slate-900 dark:text-slate-100" style="">Sophia Turner</p>
+<p class="text-xs text-slate-500" style="">IELTS Candidate</p>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm italic" style="">"Ms. Emily's feedback on my essays was invaluable. I achieved an 8.5 band score, which helped me get into my dream university in the UK."</p>
+</div>
+<div class="p-6 bg-slate-100 dark:bg-slate-800/30 rounded-xl border border-transparent hover:border-primary/30 transition-all">
+<div class="flex items-center gap-4 mb-4">
+<div class="size-12 rounded-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Student headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGULRrXTKNF4S5jfwOtAbFz6xJjHxyrMM769JRHLtY5Qsj7-uYIk_-4iTn7-HnxKEQqEWB4rM0nliUGbZF6BiCERAIe_5uUWRWLeAzFigdTvdk9q1udCIMrWiWvRV9-BHTUBYPrfJ6rhcn2Zwm2o6b9snZQXH4R1ZMsEQ9_Mu72vX0vl2iH1_uAmZ6PKkXpFu5YafOkveomm8FS-tg0XFNy8W2R24FEi3-Yxf5ZUVAENax-O0puMLcS9sRYDkPxZSxcryh0cH-Rk0" style="">
+</div>
+<div>
+<p class="font-bold text-slate-900 dark:text-slate-100" style="">Jason Khoo</p>
+<p class="text-xs text-slate-500" style="">SPM Physics Student</p>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm italic" style="">"Physics used to be my nightmare until I joined Prof. Chen's class. He explains concepts with real-world examples that actually stick!"</p>
+</div>
+</div>
+<!-- Call to Action -->
+<div class="mt-20 bg-primary/10 rounded-2xl p-8 lg:p-12 flex flex-col lg:flex-row items-center justify-between gap-8 border border-primary/20">
+<div class="max-w-xl text-center lg:text-left">
+<h2 class="text-3xl font-bold text-slate-900 dark:text-slate-100 mb-4" style="">Ready to boost your grades?</h2>
+<p class="text-slate-600 dark:text-slate-400" style="">Book a trial session with any of our expert tutors and experience the PTTI difference today.</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+<button class="px-8 py-3 bg-primary text-background-dark font-bold rounded-lg hover:scale-105 transition-transform" style="">Book Free Trial</button>
+<button class="px-8 py-3 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 font-bold rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition-colors" style="">Contact Us</button>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-900 text-slate-300 py-12 px-6 lg:px-20">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-background-dark">
+<span class="material-symbols-outlined" style="">school</span>
+</div>
+<h2 class="text-white text-xl font-bold tracking-tight" style="">PTTI Tuition</h2>
+</div>
+<p class="text-sm leading-relaxed mb-6" style="">Empowering students through personalized education and expert mentorship since 2012.</p>
+<div class="flex gap-4">
+<a class="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-all" href="#" style="">
+<span class="material-symbols-outlined text-xl" style="">social_leaderboard</span>
+</a>
+<a class="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-all" href="#" style="">
+<span class="material-symbols-outlined text-xl" style="">share</span>
+</a>
+<a class="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-all" href="#" style="">
+<span class="material-symbols-outlined text-xl" style="">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6" style="">Quick Links</h4>
+<ul class="space-y-3 text-sm">
+<li class="" style=""><a class="hover:text-primary transition-colors" href="#" style="">About Us</a></li>
+<li class="" style=""><a class="hover:text-primary transition-colors" href="#" style="">Our Tutors</a></li>
+<li class="" style=""><a class="hover:text-primary transition-colors" href="#" style="">Courses</a></li>
+<li class="" style=""><a class="hover:text-primary transition-colors" href="#" style="">Success Stories</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6" style="">Support</h4>
+<ul class="space-y-3 text-sm">
+<li class="" style=""><a class="hover:text-primary transition-colors" href="#" style="">Help Center</a></li>
+<li class="" style=""><a class="hover:text-primary transition-colors" href="#" style="">Privacy Policy</a></li>
+<li class="" style=""><a class="hover:text-primary transition-colors" href="#" style="">Terms of Service</a></li>
+<li class="" style=""><a class="hover:text-primary transition-colors" href="#" style="">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6" style="">Newsletter</h4>
+<p class="text-sm mb-4" style="">Subscribe for study tips and updates.</p>
+<div class="flex">
+<input class="bg-slate-800 border-none rounded-l-lg px-4 py-2 w-full text-sm outline-none focus:ring-1 focus:ring-primary" placeholder="Email address" type="email">
+<button class="bg-primary text-background-dark px-4 py-2 rounded-r-lg font-bold text-sm" style="">Join</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto border-t border-slate-800 mt-12 pt-8 text-center text-xs">
+<p class="" style="">© 2024 PTTI Tuition Service. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</body></html>

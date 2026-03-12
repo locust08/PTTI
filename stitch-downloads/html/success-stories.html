@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Success Stories - PTTI Tuition Malaysia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Lucide Icons for better consistency -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ecda",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#102220",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .lucide { width: 24px; height: 24px; stroke-width: 2px; }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+<div class="flex items-center gap-2">
+<div class="bg-primary p-2 rounded-lg">
+<img alt="PTTI Logo" class="h-6 w-6 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6t7j1keJ3kMHw1xRXUsxGAUx4hI4wFDUPW3QMeqG0c5yXN5f4bEuvbtKojKB-0ELjQ2wHoGBS6rSlgF6nCVh5r-dd590blI3sBxC4YC0s2WGCKK-VcSDSbDPtNdt12lWjajaEZX0z1eW7u9fxUhNdtuTT6LGGzkw8HSeNKVxgIJGkj4bGqkrcwT0ncY8sYkVfKmRSGotRLMZqipA8PU7744Xu73IqUSdkjK5JjCp4OEt0BYIIb34Q6lqTYkPjBYb2OwD4JoZSOis"/>
+</div>
+<span class="text-2xl font-black tracking-tighter text-slate-900 dark:text-slate-100">PTTI</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">About Us</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Courses</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Our Tutors</a>
+<a class="text-sm font-bold text-primary transition-colors" href="#">Success Stories</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Blog</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="hidden sm:flex px-5 py-2 text-sm font-bold bg-primary/10 text-primary hover:bg-primary/20 rounded-lg transition-all">Login</button>
+<button class="px-5 py-2 text-sm font-bold bg-primary text-background-dark hover:shadow-[0_0_20px_rgba(19,236,218,0.4)] rounded-lg transition-all">Register</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex flex-1 flex-col items-center">
+<div class="w-full max-w-[1200px] px-4 md:px-10 py-8">
+<!-- Hero Section -->
+<div class="@container mb-12">
+<div class="@[480px]:px-4">
+<div class="bg-cover bg-center flex flex-col justify-end overflow-hidden rounded-2xl min-h-[400px] relative group" style="background-image: linear-gradient(rgba(16, 34, 32, 0.2) 0%, rgba(16, 34, 32, 0.9) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwqRqWYcTEyrpNYowzfXtXOOhvfBTaba0Uq2cHXAcIUqFDd02Knal5pzXfi8KBWd8trXWobQLqQAkteMDRsJmCA2Hj-Gn7Ipc96EN5AvHxH6LibMqLj8ApW-fFrMq680ek9Vu0i29kk7NwzvrFlLqYZGQ8OxK0046v3X3EBM0_EwGjztYkLe8TBlGOeKyhbmv3p05po2pUr6bIFZyQXEqnp5rbVN4ZMM32q_OuD_wejkFe4tU6Lj1tBqgJ8Z44k1llukWE0iBBLRc');">
+<div class="flex p-8 md:p-12 flex-col gap-3">
+<span class="bg-primary text-background-dark px-4 py-1.5 rounded-full text-xs font-bold w-fit uppercase tracking-widest">Our Pride</span>
+<h1 class="text-white tracking-tight text-4xl md:text-6xl font-extrabold leading-tight">Student Success Stories</h1>
+<p class="text-slate-200 max-w-2xl text-lg md:text-xl font-medium">Secondary School Tuition (Form 1 - Form 5) in Malaysia. Real journeys of transformation and academic excellence from our global community.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Filters & Categories -->
+<div class="mb-10">
+<h2 class="text-slate-900 dark:text-slate-100 tracking-tight text-3xl font-bold text-center mb-8">Inspiring Journeys for Form 1 to Form 5 Students</h2>
+<div class="flex flex-wrap border-b border-primary/10 px-4 gap-4 md:gap-8 justify-center overflow-x-auto whitespace-nowrap scrollbar-hide">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-primary text-primary pb-3 pt-4 font-bold" href="#">All Stories</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 hover:text-primary pb-3 pt-4 transition-all" href="#">Lower Secondary (F1-F3)</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 hover:text-primary pb-3 pt-4 transition-all" href="#">SPM (F4-F5)</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 hover:text-primary pb-3 pt-4 transition-all" href="#">IGCSE</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 hover:text-primary pb-3 pt-4 transition-all" href="#">A-Levels</a>
+</div>
+</div>
+<!-- Featured Categories Icons -->
+<div class="flex w-full overflow-x-auto px-4 py-6 mb-12 scrollbar-hide justify-center">
+<div class="flex flex-row items-center gap-8 md:gap-16">
+<div class="flex flex-col items-center gap-3 w-24 text-center group cursor-pointer">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center border-2 border-transparent group-hover:border-primary group-hover:bg-primary/20 transition-all">
+<i class="text-primary" data-lucide="star"></i>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-slate-600 dark:text-slate-400">A+ Squad</p>
+</div>
+<div class="flex flex-col items-center gap-3 w-24 text-center group cursor-pointer">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center border-2 border-transparent group-hover:border-primary group-hover:bg-primary/20 transition-all">
+<i class="text-primary" data-lucide="award"></i>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-slate-600 dark:text-slate-400">Top Scorers</p>
+</div>
+<div class="flex flex-col items-center gap-3 w-24 text-center group cursor-pointer">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center border-2 border-transparent group-hover:border-primary group-hover:bg-primary/20 transition-all">
+<i class="text-primary" data-lucide="calculator"></i>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-slate-600 dark:text-slate-400">Math Pros</p>
+</div>
+<div class="flex flex-col items-center gap-3 w-24 text-center group cursor-pointer">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center border-2 border-transparent group-hover:border-primary group-hover:bg-primary/20 transition-all">
+<i class="text-primary" data-lucide="flask-conical"></i>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-slate-600 dark:text-slate-400">Science Stars</p>
+</div>
+<div class="flex flex-col items-center gap-3 w-24 text-center group cursor-pointer">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center border-2 border-transparent group-hover:border-primary group-hover:bg-primary/20 transition-all">
+<i class="text-primary" data-lucide="medal"></i>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-slate-600 dark:text-slate-400">Elite Group</p>
+</div>
+</div>
+</div>
+<!-- Testimonials Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Story 1 -->
+<article class="bg-white dark:bg-slate-800/50 border border-primary/10 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="h-56 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCUed4UuB5EcorPAp0tKEFdmQeaQJaSyYro24PCcqMuZCaZAhGXn9EOKAhRDuNVEapqbSeYYlAVdbuJ72CXayZoL8rxJW2rubkGkAJAeTzVQvfd2QP0DIC1o9blfFAudtExUapxIZHTpNRCBk4e2bQq4yFnidZgUstB2cFYP77dlNclXtt4L62CLyGByhLVwzMqibbJcexlSeyYwQWW1TkC6QHwkGRC_Cu0KeLHUm4Qrnw25Es-FA2M2VUvTtJcz8W9hmd5oz1xUMM');"></div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3">
+<i class="text-primary w-4 h-4" data-lucide="check-circle-2"></i>
+<span class="text-[10px] font-extrabold text-primary tracking-[0.2em] uppercase">SPM Form 5 Achievement</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Aina Farhana</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm italic mb-6 leading-relaxed">"PTTI transformed my fear of Physics into my favorite subject. From a D to an A+ in just 6 months during my SPM year!"</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">Physics A+</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">Maths A</span>
+</div>
+</div>
+</article>
+<!-- Story 2 -->
+<article class="bg-white dark:bg-slate-800/50 border border-primary/10 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="h-56 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCvHArR2yvjp1Rc8CyZpEz1xzKYWJLd2gAtr8dBk4wSSZbfzHH34KJaAw55CIUH9flA_U6CcPmhPSVA564-bFQX0ADgtM9UieUjgw-2MNZ8xfIGtGLwvvmPNq4yAIcKh5QUTQ87X3-1uYWfp_KR7rVvD1E5JBznh2gHqyeSOvv0uhtWd0CB4wmqoIR9BGzro-CtE9G9ojDXSBt9Jsuwxfpnc2K_99WxRB8I0sw1m1npgEx1sZBz0G0GdwAsSHWXX8BBUx_AtcL7NF0');"></div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3">
+<i class="text-primary w-4 h-4" data-lucide="check-circle-2"></i>
+<span class="text-[10px] font-extrabold text-primary tracking-[0.2em] uppercase">IGCSE Global Ranker</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Julian Tan</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm italic mb-6 leading-relaxed">"The online workshops and intensive coaching for Form 4 &amp; 5 subjects were game-changers. 9A* was possible because of PTTI's guidance."</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">9A* Achievement</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">Chemistry Pro</span>
+</div>
+</div>
+</article>
+<!-- Story 3 -->
+<article class="bg-white dark:bg-slate-800/50 border border-primary/10 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="h-56 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCK_7HowWmYqmJkdYDxiT1IPwSmhaPWSbAAIauZgDSCzqyZ94O9tQ3rxBftLRhOJ3yZpGWzy8ue3hKYNmj3by8-3EvPnj8yS3du94ycrmKAOIUovJhr3n3wY7X6wyghby7s1FwlXFPw1zEtNNklVnGWnMTpMdoTXKa08XzhwlOnQxX_FclqYDKzXN_xO_AKO7vBB5ZIYeaX6arJDdTpw3ScPw_pabR_cODZlnlF9W6PDL7mKz9HLCDSMc64fkQN98hoZNr4rnGSL7c');"></div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3">
+<i class="text-primary w-4 h-4" data-lucide="check-circle-2"></i>
+<span class="text-[10px] font-extrabold text-primary tracking-[0.2em] uppercase">Scholarship Recipient</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Sarah Wilkinson</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm italic mb-6 leading-relaxed">"After excelling in my Form 5 SPM trials with PTTI, I secured a full university scholarship through their incredible mentorship program."</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">Straight A's</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">Scholarship</span>
+</div>
+</div>
+</article>
+</div>
+<!-- Case Study Section -->
+<section class="mt-24 py-16 px-6 md:px-16 bg-gradient-to-br from-primary/10 to-transparent rounded-[2rem] border border-primary/20 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
+<div class="flex flex-col lg:flex-row gap-16 items-center relative z-10">
+<div class="lg:w-1/2">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 rounded-full mb-6">
+<i class="text-primary w-4 h-4" data-lucide="book-open"></i>
+<span class="text-primary font-extrabold text-[10px] tracking-[0.2em] uppercase">In-Depth Case Study</span>
+</div>
+<h2 class="text-3xl md:text-5xl font-extrabold mb-8 text-slate-900 dark:text-white leading-tight">From Failing Add-Maths to Form 5 Top Scorer</h2>
+<p class="text-slate-600 dark:text-slate-300 mb-8 text-lg leading-relaxed">Kevin struggled with foundational Malaysian secondary school concepts for years. Through our personalized 1-on-1 intensive program designed for Form 1 to Form 5 students, he unlocked his true potential.</p>
+<ul class="space-y-6 mb-10">
+<li class="flex items-start gap-4">
+<div class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center">
+<i class="text-primary w-4 h-4" data-lucide="check"></i>
+</div>
+<span class="text-slate-700 dark:text-slate-300 font-medium">Personalized diagnostic assessment identified Form 1-3 core gaps</span>
+</li>
+<li class="flex items-start gap-4">
+<div class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center">
+<i class="text-primary w-4 h-4" data-lucide="check"></i>
+</div>
+<span class="text-slate-700 dark:text-slate-300 font-medium">24/7 access to specialized tutor support via dedicated channel</span>
+</li>
+<li class="flex items-start gap-4">
+<div class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center">
+<i class="text-primary w-4 h-4" data-lucide="check"></i>
+</div>
+<span class="text-slate-700 dark:text-slate-300 font-medium">Exclusive PTTI study modules focused on latest SPM exam trends</span>
+</li>
+</ul>
+<button class="bg-primary text-background-dark px-10 py-4 rounded-xl font-bold hover:shadow-[0_10px_30px_rgba(19,236,218,0.3)] transition-all flex items-center gap-3">
+                            Read Full Case Study <i class="w-5 h-5" data-lucide="arrow-right"></i>
+</button>
+</div>
+<div class="lg:w-1/2 relative group">
+<div class="rounded-[2rem] overflow-hidden shadow-2xl transition-all duration-700 border-8 border-white dark:border-slate-800">
+<img alt="Students working together" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpmlEzBzgAeSLGCxzOtK0IH4FflyG_iS-vRqEtTi0Ui7GCzaFjm1PmJWDo_odbtiKMz6iZfCILoSJ7Ba1EecezYSZouCyNjNwEXcK2FAevjdUGpSkEYX7aCwCpVj-IZAETH11U4L4f4JZ99panEWMZiGxR8_MMCH19jQelk1nao5JlsX8zBSOOIiZld_8XuCKJHopgkn4sazZcDs9MipUaHD5qtii_Qmr00CFfbG2YZ4rJG6HeOeYwPWp_Am9dFhw5FsKzQVOeJsI"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-white dark:bg-slate-900 p-8 rounded-3xl shadow-2xl border border-primary/20 min-w-[240px]">
+<p class="text-5xl font-black text-primary mb-1">92%</p>
+<p class="text-xs font-extrabold uppercase tracking-widest text-slate-500">Average Score Improvement</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="mt-32 mb-20 text-center">
+<h2 class="text-4xl md:text-5xl font-extrabold mb-8 text-slate-900 dark:text-white">Are you ready to be our next success story?</h2>
+<p class="text-slate-600 dark:text-slate-400 mb-12 max-w-3xl mx-auto text-xl leading-relaxed">Join thousands of Form 1 to Form 5 students in Malaysia who have unlocked their true potential with PTTI. Your journey to academic excellence starts here.</p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center">
+<button class="bg-primary text-background-dark px-12 py-5 rounded-2xl font-bold text-xl hover:scale-105 hover:shadow-[0_20px_40px_rgba(19,236,218,0.3)] transition-all">Start Your Free Trial</button>
+<button class="border-2 border-primary text-primary px-12 py-5 rounded-2xl font-bold text-xl hover:bg-primary/5 transition-all">Contact Academic Advisor</button>
+</div>
+<p class="mt-8 text-sm font-semibold text-slate-500 uppercase tracking-widest">Available for all Secondary levels (Form 1 - Form 5)</p>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-900 border-t border-primary/10 py-20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12 lg:gap-8">
+<div class="col-span-2">
+<div class="flex items-center gap-2 mb-8">
+<div class="bg-primary p-2.5 rounded-xl">
+<img alt="PTTI Logo" class="h-6 w-6 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACcHjZvhuDzjrE_a9qhMfDzZ4_DQ7_xDRbLOiU75PAiNbhimoGxprqILyF-sZBXhC-KWR03-oX2pS7h8f0-XLw5am-k9UvSJklFJiqe2y5XOmGdV5jzQTJPsbO4T4WFI-u3XCgAOCXS1bEJLLh2MxCWXYWf3uN8D-woL5PnQnPnSl0SuAhbjU6gDMs217eqlf4DQWhn5TDGKG3U0hW0k3KV1IjVk53-XZO8pMmtp0kvu5uRc1ypt6h4z7aypIRhlM63te-iFoUCT8"/>
+</div>
+<span class="text-3xl font-black tracking-tighter">PTTI</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 max-w-sm mb-8 leading-relaxed">The leading tuition specialist for Form 1 until Form 5 students in Malaysia. Empowering excellence through expert guidance since 2012.</p>
+<div class="flex gap-4">
+<a class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-background-dark transition-all" href="#">
+<i data-lucide="facebook"></i>
+</a>
+<a class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-background-dark transition-all" href="#">
+<i data-lucide="instagram"></i>
+</a>
+<a class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-background-dark transition-all" href="#">
+<i data-lucide="youtube"></i>
+</a>
+<a class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-background-dark transition-all" href="#">
+<i data-lucide="twitter"></i>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-8 uppercase text-[10px] tracking-[0.2em] text-slate-400">Quick Links</h4>
+<ul class="space-y-4 text-sm font-semibold">
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">About PTTI</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Secondary Courses</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Our Tutors</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">SPM Packages</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-8 uppercase text-[10px] tracking-[0.2em] text-slate-400">Support</h4>
+<ul class="space-y-4 text-sm font-semibold">
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Student Help Desk</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-8 uppercase text-[10px] tracking-[0.2em] text-slate-400">Newsletter</h4>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Get Malaysia exam tips and trial paper updates.</p>
+<div class="flex flex-col gap-3">
+<input class="bg-slate-100 dark:bg-slate-800 border-none rounded-xl px-5 py-3 w-full text-sm focus:ring-2 focus:ring-primary" placeholder="Your school email" type="email"/>
+<button class="bg-primary px-5 py-3 rounded-xl text-background-dark font-bold flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+                            Subscribe <i class="w-4 h-4" data-lucide="send"></i>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-primary/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-bold text-slate-400 uppercase tracking-widest">
+<p>© 2024 PTTI Tuition Services Malaysia. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-primary transition-colors" href="#">Form 1 - 5 Specialist</a>
+<a class="hover:text-primary transition-colors" href="#">Certified Tutors</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+<script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+</script>
+</body></html>

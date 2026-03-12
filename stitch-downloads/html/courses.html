@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ecda",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#102220",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Lexend', sans-serif; }
+        .material-symbols-outlined { font-size: 24px; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar - Standardized to match SCREEN_18 -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+<div class="flex items-center gap-2">
+<div class="bg-primary p-2 rounded-lg">
+<img alt="PTTI Logo" class="h-6 w-6 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAj1h10QHCHl-Dbhp0Z1lGVLFc3tY0gxELu8qGCnQtpE5eeZc9RO3sKwSMoxKeo19GVf7JTi6mUZA9sunzCfGm4r1Rx4TeExz4Jw1ChXWLgZhsUB_D6MIQ57AM60x9fBJ0am101Lk38H5kmOU9wFWYnuw-CUtdDbp6AHiRL3orbSfRiy-YKrbIQQVwN6_rjYuR-pjTU8TmgtL8KpAVSvBvygL444NLctDQYh_-cG638y_wBPH_lasYXKMXMsF_h2sp4Io95jB62zU"/>
+</div>
+<span class="text-2xl font-black tracking-tighter text-slate-900 dark:text-slate-100">PTTI</span>
+</div>
+<nav class="hidden lg:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">About Us</a>
+<a class="text-sm font-semibold text-primary" href="#">Courses</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Our Tutors</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Success Stories</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Blog</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="hidden sm:flex px-5 py-2 text-sm font-bold bg-primary/10 text-primary hover:bg-primary/20 rounded-lg transition-all">Login</button>
+<button class="px-5 py-2 text-sm font-bold bg-primary text-background-dark hover:shadow-[0_0_20px_rgba(19,236,218,0.4)] rounded-lg transition-all">Register</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 max-w-[1200px] mx-auto w-full px-6 py-10">
+<!-- Hero Header Section -->
+<div class="flex flex-col gap-4 mb-10">
+<h1 class="text-4xl md:text-5xl font-black leading-tight tracking-tight text-slate-900 dark:text-slate-100">
+                    Our Courses &amp; Subjects
+                </h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl">Specialized online and physical tuition tailored for secondary school students from Form 1 until Form 5. Choose the right package to excel in your SPM, IGCSE, or PT3 examinations.</p>
+</div>
+<!-- Filter Tabs -->
+<div class="flex gap-3 pb-6 overflow-x-auto no-scrollbar">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary px-6 text-background-dark text-sm font-semibold">
+                    All Subjects
+                </button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-6 text-slate-700 dark:text-slate-300 text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-700">
+                    Science Stream
+                    <span class="material-symbols-outlined !text-[18px]">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-6 text-slate-700 dark:text-slate-300 text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-700">
+                    Art Stream
+                    <span class="material-symbols-outlined !text-[18px]">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-6 text-slate-700 dark:text-slate-300 text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-700">
+                    Lower Secondary
+                    <span class="material-symbols-outlined !text-[18px]">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-6 text-slate-700 dark:text-slate-300 text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-700">
+                    IGCSE
+                    <span class="material-symbols-outlined !text-[18px]">expand_more</span>
+</button>
+</div>
+<!-- Featured Course Card -->
+<div class="mb-12 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl overflow-hidden @xl:flex-row @xl:items-center border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+<div class="w-full @xl:w-1/2 bg-center bg-no-repeat aspect-video bg-cover" data-alt="Science laboratory equipment for physics intensive course" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAPLOtnFos8vypSMD22Brq9q7eti0PoW3q_WvDAVbLiq12v4riB8NGv9BTEqCZjAymMTC6rbKVxbs3Kx5FwISAgvDhmjtTJxqpU7OQxVyPO53wq5Q6FR2Em8WA2u2q_wMK7tXeI1mOYNLQtLWKWDGfoldjOmWdh9o7gVyTt4J6BrNMa3aDmCK7jcnPhJwfEnvHeFg1C1i1W-9ruQVRHG55oQ4atZziuv7WkXIJByw4vZ4MMCLfWWjVM95aviWmxpIh-zBCNVI1USss");'></div>
+<div class="flex w-full flex-col p-8 gap-4">
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 bg-primary/20 text-primary text-xs font-bold uppercase rounded-full">Best Seller</span>
+<span class="text-slate-500 text-sm font-medium">1,200+ Students enrolled</span>
+</div>
+<h3 class="text-2xl font-bold leading-tight">SPM Physics Intensive</h3>
+<p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed">
+                            Full syllabus coverage with expert tips from Malaysia's top tutors. Includes weekly live sessions, exclusive module books, and 24/7 Q&amp;A support.
+                        </p>
+<div class="flex items-center justify-between mt-4">
+<div>
+<p class="text-slate-400 text-xs uppercase font-bold tracking-wider">Starting at</p>
+<p class="text-2xl font-black text-primary">RM 150<span class="text-sm font-normal text-slate-500">/month</span></p>
+</div>
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary text-background-dark text-sm font-bold hover:brightness-110 transition-all">
+<span>Enroll Now</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Course Grid -->
+<h2 class="text-2xl font-bold mb-8 flex items-center gap-3"><span class="material-symbols-outlined text-primary">auto_awesome</span> Available Subjects (Form 1 - Form 5)</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Course Card 1 -->
+<div class="flex flex-col rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 group">
+<div class="relative h-48 w-full bg-center bg-no-repeat bg-cover transition-transform group-hover:scale-105 duration-500" data-alt="Mathematical equations on a chalkboard" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFL44E80N_BCiHRPbjhLWmU1SlCEagcVVIn4Ghzv2YDYnNdlreDLywljzdl4OQEsNK8Vepo17YqnJ2KcQ71Q4fcAAlEr5dTaSNU9lXPczxrUd0eYBi7RJ5bBOfF-9taoswD83EP7rmUMCC6SmFgbA2BXz1ynk-MbGW9vn6pQ5g3pvswNXsDD22YNUwVmMqmCzI0_sIaNqazpyqCjDF_7KY9Afde2dTyrbEiTOZ2oIdPjUedNmPaEIMJGAK3Fh0WgdUiUlMTx-q5Jw");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4"><span class="px-2 py-1 bg-slate-900/80 text-white text-[10px] font-bold uppercase rounded mr-1">Form 4 &amp; 5</span>
+<span class="px-2 py-1 bg-primary text-background-dark text-[10px] font-bold uppercase rounded">Popular</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h4 class="text-lg font-bold mb-2">Additional Mathematics</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-6 flex-1">Mastering KSSM calculus, trigonometry, and statistics with simplified techniques for Form 4 and Form 5 students.</p>
+<div class="flex items-center justify-between">
+<p class="font-bold">RM 150<span class="text-xs font-normal text-slate-500">/mo</span></p>
+<button class="h-9 px-4 rounded-lg bg-primary/10 text-primary text-xs font-bold hover:bg-primary hover:text-background-dark transition-colors">
+                                Enroll
+                            </button>
+</div>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="flex flex-col rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 group">
+<div class="relative h-48 w-full bg-center bg-no-repeat bg-cover transition-transform group-hover:scale-105 duration-500" data-alt="Chemistry laboratory glass equipment" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBlzB6rDJpvlcb3mNMiMNlDaTeXQairw-JVXXVqfTY9covmkbXadvYxxeDgUD-UWKV7ab2f1CLI2nreI9UW3tKZ5Bay5wlMRKgY7BwtAHudm4XYrz93XSiY1GQ4gEK1qWkoiJ6Ym_mf_N9wMA007vlZlrLMhselbsXp55oX1ObORL56MIdhjbUrywpKuAh2QmLfy2PgbImfhaaZfyJTdc6yogZFTXPGQXvALpMACvjoHpK-UZ-MkHVaMjEGZtbgyh8w9_ryMNsHxoc");'><div class="absolute bottom-4 left-4"><span class="px-2 py-1 bg-slate-900/80 text-white text-[10px] font-bold uppercase rounded">Form 4 &amp; 5</span></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h4 class="text-lg font-bold mb-2">SPM Chemistry</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-6 flex-1">
+                            Understand chemical bonding, rates of reaction, and carbon compounds with visual experiments.
+                        </p>
+<div class="flex items-center justify-between">
+<p class="font-bold">RM 150<span class="text-xs font-normal text-slate-500">/mo</span></p>
+<button class="h-9 px-4 rounded-lg bg-primary/10 text-primary text-xs font-bold hover:bg-primary hover:text-background-dark transition-colors">
+                                Enroll
+                            </button>
+</div>
+</div>
+</div>
+<!-- Course Card 3 -->
+<div class="flex flex-col rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 group">
+<div class="relative h-48 w-full bg-center bg-no-repeat bg-cover transition-transform group-hover:scale-105 duration-500" data-alt="Biological cell structure illustration" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBO1a4stC_j9_W0CMiGfSGcRx9-KsB6I3Yrt8lWUCcFHO8hGfZ3aN2fJyHHaL26MMm4_XULfFgCBIEV8GvyBqJN8XiQiYkMbIr7EqU-nDE5vFVlofJIQmOhw829qYzq5zu2qHAb_E46w4LL0fFR4NGGVuGVGF6YhdHaxmYYjctbzl9w0afaUEZNM8H4Xlv4EWTGANcG3qJ5eYtiX645OGJBWjiC26Agz7J3vYeDaIHhDq9MGxuWSy5X7pVhskVVXejqAwCnHs1HriQ");'><div class="absolute bottom-4 left-4"><span class="px-2 py-1 bg-slate-900/80 text-white text-[10px] font-bold uppercase rounded">Form 4 &amp; 5</span></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h4 class="text-lg font-bold mb-2">SPM Biology</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-6 flex-1">
+                            In-depth study of cell structure, physiology, and genetics designed for high marks.
+                        </p>
+<div class="flex items-center justify-between">
+<p class="font-bold">RM 150<span class="text-xs font-normal text-slate-500">/mo</span></p>
+<button class="h-9 px-4 rounded-lg bg-primary/10 text-primary text-xs font-bold hover:bg-primary hover:text-background-dark transition-colors">
+                                Enroll
+                            </button>
+</div>
+</div>
+</div>
+<!-- Course Card 4 -->
+<div class="flex flex-col rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 group">
+<div class="relative h-48 w-full bg-center bg-no-repeat bg-cover transition-transform group-hover:scale-105 duration-500" data-alt="Person working on accounting spreadsheets" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDSid1gM1uSThqJOZOb1trp3ADRp4G1bY3br-kQCfnxVd80CqtnP-lq4iCglyBX_j0HNE1342iKtb-zRP-QqQCHqhaartKHxaHyLvjFubz_5elvWhWek1yD_6IBY1cgi8dg4l3evah9JSExkEDK8soGF5UoqEfu4zwRFGlHXtOAlHILA_XIlTuOJylX_r23v306IalmcEiTedbbV-bvzPQNBWbqg9GzjYfdy4nk24x__e4bHSsIFrQfDXXsFbHqKD3elqdhfFN_jJo");'><div class="absolute bottom-4 left-4"><span class="px-2 py-1 bg-slate-900/80 text-white text-[10px] font-bold uppercase rounded">Form 4 &amp; 5</span></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h4 class="text-lg font-bold mb-2">Prinsip Perakaunan</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-6 flex-1">
+                            Mastering journals, ledgers, and financial statements with practical accounting tips.
+                        </p>
+<div class="flex items-center justify-between">
+<p class="font-bold">RM 130<span class="text-xs font-normal text-slate-500">/mo</span></p>
+<button class="h-9 px-4 rounded-lg bg-primary/10 text-primary text-xs font-bold hover:bg-primary hover:text-background-dark transition-colors">
+                                Enroll
+                            </button>
+</div>
+</div>
+</div>
+<!-- Course Card 5 -->
+<div class="flex flex-col rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 group">
+<div class="relative h-48 w-full bg-center bg-no-repeat bg-cover transition-transform group-hover:scale-105 duration-500" data-alt="Stack of historical and literature books" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAP0CWNEErvx4HWqGrZIXv-YcssD7mT_Z5oeAUKG7UticCjIr_RbtZkDyI3kRiIbOWXeLVjUuvd9rYtn_uYkVgarLqHCjj3jQGzmXSI70-XBpIDPQ5P88DDhZU2OV-6zHFkN-Y2quGEFnFwST5QTRvvKz4tXgMjJwHK5RyfsN1c_4IbB2bj6JJAcaKkvIWRjc7eFA3TrICl8dqh56lMXnoX_c4JBdvMETnaXpOHHhEQE-NCliLSiQrlkxrk0uYXtaXLyldjNf0-PLg");'><div class="absolute bottom-4 left-4"><span class="px-2 py-1 bg-slate-900/80 text-white text-[10px] font-bold uppercase rounded">Form 1 - 5</span></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h4 class="text-lg font-bold mb-2">SPM Sejarah</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-6 flex-1">
+                            Techniques for memorization and answering critical KBAT questions effectively.
+                        </p>
+<div class="flex items-center justify-between">
+<p class="font-bold">RM 120<span class="text-xs font-normal text-slate-500">/mo</span></p>
+<button class="h-9 px-4 rounded-lg bg-primary/10 text-primary text-xs font-bold hover:bg-primary hover:text-background-dark transition-colors">
+                                Enroll
+                            </button>
+</div>
+</div>
+</div>
+<!-- Course Card 6 -->
+<div class="flex flex-col rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 group">
+<div class="relative h-48 w-full bg-center bg-no-repeat bg-cover transition-transform group-hover:scale-105 duration-500" data-alt="Teacher in front of a classroom" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuARk-mSB14jMx9t-U7mtXnko6HA7GCb3Zu3_STiko2tH-IwtsNYbOPF1Jz4feCQ4yhIhSQMmFiu42h7tw91hLk5ND2tF1AkyaDf0lvnRHYtAuqvbPJergaL2WMqpbe-7Ww4qUJPSh3bjzALvK0KRAmmrfrJiXIKQ3E08-xnnRKW_LmMmMeid6JVex_p6-mzXSXKAETKn4aWxRFKuhxOXvZ64gjURvvfYjmlarT--WIez7cLQzVR_SCtNFdJupd6DEgY-Eb3k7sAFtA");'><div class="absolute bottom-4 left-4"><span class="px-2 py-1 bg-slate-900/80 text-white text-[10px] font-bold uppercase rounded">Form 1 - 5</span></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h4 class="text-lg font-bold mb-2">Bahasa Melayu &amp; English</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-6 flex-1">Comprehensive language package for Form 1 to Form 5, focusing on essay writing, grammar, and KSSM syllabus mastery.</p>
+<div class="flex items-center justify-between">
+<p class="font-bold">RM 180<span class="text-xs font-normal text-slate-500">/mo</span></p>
+<button class="h-9 px-4 rounded-lg bg-primary/10 text-primary text-xs font-bold hover:bg-primary hover:text-background-dark transition-colors">
+                                Enroll
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Promotion Section -->
+<div class="mt-20 p-10 rounded-2xl bg-slate-900 text-slate-100 flex flex-col md:flex-row items-center gap-10">
+<div class="flex-1">
+<h3 class="text-3xl font-bold mb-4">Want the Full Experience?</h3>
+<p class="text-slate-400 mb-8">Save up to 30% when you enroll in our Full Stream Package. Get access to all core subjects, trial exam workshops, and personalized mentoring.</p>
+<button class="px-8 py-4 bg-primary text-background-dark font-bold rounded-lg hover:scale-105 transition-transform">
+                        View Bundles &amp; Pricing
+                    </button>
+</div>
+<div class="w-full md:w-1/3">
+<div class="bg-primary/10 border border-primary/30 p-6 rounded-xl flex flex-col gap-4">
+<div class="flex justify-between items-center">
+<span class="text-sm font-medium">Science Stream Bundle</span>
+<span class="text-xs px-2 py-1 bg-primary text-background-dark font-bold rounded">BEST VALUE</span>
+</div>
+<p class="text-3xl font-black">RM 450<span class="text-sm font-normal text-slate-400">/month</span></p>
+<ul class="text-sm text-slate-300 flex flex-col gap-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary !text-[16px]">check_circle</span> 5 Subjects Included</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary !text-[16px]">check_circle</span> 2 Bonus Electives</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary !text-[16px]">check_circle</span> Weekly Q&amp;A Sessions</li>
+</ul>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-900/50 py-16 px-6 md:px-20 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<div class="size-6 bg-primary rounded flex items-center justify-center text-background-dark">
+<span class="material-symbols-outlined !text-[16px]">school</span>
+</div>
+<h2 class="text-lg font-bold leading-tight">PTTI Tuition</h2>
+</div>
+<p class="text-slate-500 text-sm leading-relaxed">Providing high-quality education and results-oriented coaching for secondary students in Malaysia since 2014.</p>
+</div>
+<div>
+<h4 class="font-bold mb-6">Quick Links</h4>
+<ul class="flex flex-col gap-4 text-sm text-slate-500">
+<li><a class="hover:text-primary" href="#">All Courses</a></li>
+<li><a class="hover:text-primary" href="#">Tutor Profiles</a></li>
+<li><a class="hover:text-primary" href="#">Exam Schedule</a></li>
+<li><a class="hover:text-primary" href="#">Success Stories</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Support</h4>
+<ul class="flex flex-col gap-4 text-sm text-slate-500">
+<li><a class="hover:text-primary" href="#">Help Center</a></li>
+<li><a class="hover:text-primary" href="#">Refund Policy</a></li>
+<li><a class="hover:text-primary" href="#">Terms of Service</a></li>
+<li><a class="hover:text-primary" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Newsletter</h4>
+<p class="text-sm text-slate-500 mb-4">Get the latest study tips and course updates.</p>
+<div class="flex rounded-lg overflow-hidden h-10 border border-slate-300 dark:border-slate-700">
+<input class="flex-1 px-4 bg-transparent border-none text-sm focus:ring-0" placeholder="Your email" type="email"/>
+<button class="bg-primary text-background-dark px-4 font-bold text-xs uppercase">Join</button>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto mt-16 pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-400 text-xs">
+<p>© 2024 PTTI Tuition Service. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary transition-colors" href="#">Facebook</a>
+<a class="hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="hover:text-primary transition-colors" href="#">TikTok</a>
+<a class="hover:text-primary transition-colors" href="#">YouTube</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,10 @@
+<svg width="320" height="108" viewBox="0 0 320 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="108" fill="transparent"/>
+  <rect x="16" y="24" width="58" height="58" rx="18" fill="#1CE3D8"/>
+  <rect x="29" y="37" width="32" height="32" rx="10" fill="white"/>
+  <path d="M34 60V47.5H57V60" stroke="#1C78BF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37 44C38.5 40.5 41.5 39 45 39C48.5 39 51.5 40.5 53 44" stroke="#8BC53F" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="45.5" y="60" text-anchor="middle" fill="#1C78BF" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">PTTI</text>
+  <text x="88" y="50" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="0.02em">PTTI</text>
+  <text x="88" y="77" fill="#5E7471" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="0.26em">TUITION MALAYSIA</text>
+</svg>

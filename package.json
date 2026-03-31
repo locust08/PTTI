@@ -1,17 +1,20 @@
 {
-  "name": "ptti-site",
+  "name": "lp-ptti",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "dev": "node scripts/run-with-doppler.mjs next dev",
+    "build": "node scripts/run-with-doppler.mjs next build",
+    "start": "node scripts/run-with-doppler.mjs next start",
+    "lint": "node scripts/run-with-doppler.mjs eslint .",
+    "typecheck": "node scripts/run-with-doppler.mjs tsc --noEmit"
   },
   "dependencies": {
     "@base-ui/react": "^1.2.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "embla-carousel-autoplay": "^8.6.0",
+    "embla-carousel-react": "^8.6.0",
     "lucide-react": "^0.577.0",
     "next": "16.1.6",
     "react": "19.2.3",

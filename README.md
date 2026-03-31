@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PTTI Microsite
 
-## Getting Started
+Microsite for PTTI tuition services in Malaysia, built with Next.js App Router, `shadcn/ui`, Lucide React, and Doppler-managed local environment variables.
 
-First, run the development server:
+## Stack
+
+- Next.js 16
+- React 19
+- Tailwind CSS 4
+- `shadcn/ui`
+- Lucide React
+- Doppler CLI
+
+## Local setup
+
+1. Log in to Doppler:
+
+```bash
+doppler login
+```
+
+2. Confirm the workspace is scoped to this folder:
+
+```bash
+doppler setup --project ptti-home-page --config dev_personal
+```
+
+3. Run the app:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The npm scripts already run through `doppler run -- ...`, so the app always starts with Doppler in front of it.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+If your Doppler session has expired, the local scripts now fall back to plain command execution so this repo can still boot for local development. Re-authenticate when you need fresh secrets:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+doppler login
+doppler setup --project ptti-home-page --config dev_personal
+```
 
-## Learn More
+## Available routes
 
-To learn more about Next.js, take a look at the following resources:
+- `/`
+- `/about-us`
+- `/courses`
+- `/blog-news`
+- `/our-tutors`
+- `/contact-us`
+- `/success-stories`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Validation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run typecheck
+npm run lint
+npm run build
+```
 
-## Deploy on Vercel
+## Stitch source references
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Downloaded Stitch HTML and screenshot references are stored in:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `stitch-downloads/html/`
+- `stitch-downloads/screenshots/`
+
+These files were used as the source context for recreating the requested screens as reusable Next.js pages.
